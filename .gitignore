@@ -1,0 +1,12 @@
+models/
+logs/
+outputs/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+README_LOCAL_DEPLOY.md
+*.ps1
+*.bat
